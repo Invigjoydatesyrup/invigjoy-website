@@ -1,0 +1,1 @@
+console.log("Invigjoy Website Loaded Successfully");
